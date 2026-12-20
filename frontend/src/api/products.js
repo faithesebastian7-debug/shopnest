@@ -1,8 +1,8 @@
 import axios from "axios";
 
-const apiBaseUrl = import.meta.env.DEV
-  ? "/api"
-  : "https://shopnest-render.onrender.com/api";
+// In development Vite proxies /api; on Netlify the _redirects file proxies
+// /api/* to the Render backend, so the browser always calls same-origin.
+const apiBaseUrl = "/api";
 
 export function normalizeProducts(payload) {
   const products = Array.isArray(payload)
