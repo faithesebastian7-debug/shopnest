@@ -1,1 +1,5 @@
-/* /index.html 200
+# Proxy API calls to the ShopNest backend on Render (same-origin, avoids CORS).
+/api/*  https://shopnest-render.onrender.com/api/:splat  200
+
+# SPA fallback so client-side routes like /products/1 work on refresh.
+/*  /index.html  200
