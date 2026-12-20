@@ -805,11 +805,7 @@ loginForm.addEventListener(
 async function loadProducts() {
 
     try {
-        const apiBaseUrl =
-            window.location.hostname === 'localhost' ||
-            window.location.hostname === '127.0.0.1'
-                ? '/api'
-                : 'https://shopnest-backend.onrender.com/api';
+        const apiBaseUrl = '/api';
         const response = await fetch(`${apiBaseUrl}/products`);
 
         if (!response.ok) {

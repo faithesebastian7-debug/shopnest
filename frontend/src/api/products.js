@@ -1,8 +1,6 @@
 import axios from "axios";
 
-const apiBaseUrl = import.meta.env.DEV
-  ? "/api"
-  : "https://shopnest-render.onrender.com/api";
+const apiBaseUrl = "/api";
 
 export function normalizeProducts(payload) {
   const products = Array.isArray(payload)
